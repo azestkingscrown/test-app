@@ -1,0 +1,6 @@
+{
+  "name": "우리모임",
+  "description": "지인들과 외부 서버를 통해 일정, 연락처, 채팅을 간편하게 공유하는 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

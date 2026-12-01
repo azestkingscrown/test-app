@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">우리모임</string>
+
+    <!-- Navigation tabs -->
+    <string name="nav_schedule">일정</string>
+    <string name="nav_contacts">연락처</string>
+    <string name="nav_chat">채팅</string>
+
+    <!-- Top bar & server status -->
+    <string name="cd_server_settings">외부 서버 및 권한 설정</string>
+    <string name="cd_sync_now">외부 서버 동기화</string>
+    <string name="status_server_connected">서버 연결됨</string>
+    <string name="status_server_local">로컬 대기</string>
+    <string name="status_server_syncing">동기화 중</string>
+    <string name="status_server_error">연결 확인 필요</string>
+
+    <!-- Schedule screen -->
+    <string name="schedule_add">일정 추가</string>
+    <string name="schedule_import_device">기기 캘린더</string>
+    <string name="schedule_export_ics">ICS 저장</string>
+    <string name="schedule_all_upcoming">전체 일정</string>
+    <string name="schedule_selected_day">선택한 날짜</string>
+    <string name="schedule_empty_title">공유된 일정이 없습니다</string>
+    <string name="schedule_empty_desc">새 모임 일정을 만들거나 기기 캘린더에서 일정을 가져와 지인들과 공유해보세요.</string>
+    <string name="schedule_save_to_device">기기 캘린더에 저장</string>
+    <string name="schedule_share_to_chat">채팅에 공유</string>
+    <string name="schedule_delete">삭제</string>
+
+    <!-- Contacts screen -->
+    <string name="contacts_add">연락처 추가</string>
+    <string name="contacts_import_device">기기 연락처</string>
+    <string name="contacts_search_hint">이름, 전화번호, 모임 태그 검색</string>
+    <string name="contacts_empty_title">공유된 연락처가 없습니다</string>
+    <string name="contacts_empty_desc">기기 연락처에서 불러오거나 직접 추가하여 지인들과 연락처를 함께 관리하세요.</string>
+    <string name="contacts_call">전화 걸기</string>
+    <string name="contacts_save_to_device">기기 연락처에 저장</string>
+    <string name="contacts_export_vcf">VCF 저장</string>
+    <string name="contacts_share_to_chat">채팅에 공유</string>
+
+    <!-- Chat screen -->
+    <string name="chat_input_hint">메시지를 입력하세요</string>
+    <string name="chat_send">전송</string>
+    <string name="chat_attach_photo">사진</string>
+    <string name="chat_attach_file">파일</string>
+    <string name="chat_attach_schedule">일정</string>
+    <string name="chat_attach_contact">연락처</string>
+    <string name="chat_empty_title">아직 대화가 없습니다</string>
+    <string name="chat_empty_desc">지인들과 인사를 나누거나 일정, 연락처, 파일을 간편하게 공유해보세요.</string>
+    <string name="chat_save_file">저장소에 저장</string>
+
+    <!-- Server & Permissions Settings -->
+    <string name="settings_title">서버 및 권한 설정</string>
+    <string name="settings_back">뒤로</string>
+    <string name="settings_profile_section">내 프로필</string>
+    <string name="settings_server_section">외부 공유 서버</string>
+    <string name="settings_permissions_section">필수 권한 (3가지)</string>
+    <string name="settings_storage_backup_section">저장소 백업 및 복원</string>
+    <string name="settings_api_spec_title">외부 서버 REST API 규격</string>
+    <string name="settings_test_connection">연결 테스트</string>
+    <string name="settings_save_and_sync">저장 및 동기화</string>
+    <string name="perm_contacts_title">연락처 권한</string>
+    <string name="perm_contacts_desc">기기 연락처를 불러오거나 공유 연락처를 기기에 저장합니다.</string>
+    <string name="perm_calendar_title">캘린더 권한</string>
+    <string name="perm_calendar_desc">기기 캘린더 일정을 가져오거나 공유 일정을 기기에 등록합니다.</string>
+    <string name="perm_storage_title">저장소 접근 (파일 · 사진)</string>
+    <string name="perm_storage_desc">시스템 파일 선택기와 사진 선택기로 첨부파일 공유 및 백업을 처리합니다.</string>
+    <string name="perm_granted">허용됨</string>
+    <string name="perm_required">허용 필요</string>
+    <string name="perm_ready">사용 가능</string>
+    <string name="perm_request">권한 허용</string>
+</resources>
